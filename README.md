@@ -2,7 +2,7 @@
 
 # DronePilot: daylight planner for drone flights
 
-**Live:** TODO: add the live link after the first deploy
+**Live:** https://web-lab13-dronepilot-production.up.railway.app
 
 Choose a city in Bosnia and Herzegovina, a date and a time. The page shows whether the flight would be in daylight, when the sun rises and sets, and when the golden hour for filming is. IT 2001 Web Programming, Lab 13.
 
