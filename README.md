@@ -25,4 +25,4 @@ vendor/bin/phpunit
 
 ## Red run (not deployed)
 
-TODO: add the link of the red run (Task 5)
+[Run of commit 809f59e](https://github.com/harismaslo01/web-lab13-dronepilot/actions/runs/52947793672): one test was broken on purpose. The run failed, Railway did not deploy the commit, and `/api/health.php` still showed the previous one, `55611a0`.
