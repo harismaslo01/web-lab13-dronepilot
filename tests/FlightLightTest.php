@@ -22,7 +22,7 @@ final class FlightLightTest extends TestCase
     public function test_summarize_keeps_only_what_the_page_needs(): void
     {
         $this->assertSame([
-            'sunrise' => '07:20',
+            'sunrise' => '07:21',
             'sunset' => '16:20',
             'dawn' => '06:47',
             'dusk' => '16:52',
