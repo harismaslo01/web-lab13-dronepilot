@@ -1,0 +1,29 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+      - run: composer install --no-interaction --prefer-dist
+      - run: find src public -name "*.php" -print0 | xargs -0 -n1 php -l
+      - run: vendor/bin/phpunit
+
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -t app .
+      - run: docker run -d --name app -e PORT=8080 -p 8080:8080 app
+      - name: The container answers on $PORT
+        run: curl --fail --silent --show-error --retry 10 --retry-delay 1 --retry-all-errors http://localhost:8080/api/health.php
+      - if: failure()
+        run: docker logs app

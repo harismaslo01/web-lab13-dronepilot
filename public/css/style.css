@@ -1,0 +1,7 @@
+/* The colours of DronePilot Services. */
+:root { --sky-deep: #0b2a5b; --sky-mid: #1f63c6; --sky-pale: #eaf4ff; --brand-accent: #ffc93c; --ink: #0f172a; }
+body { background: var(--sky-pale); color: var(--ink); font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+header { background: var(--sky-deep); color: #fff; border-bottom: 4px solid var(--brand-accent); }
+.page { max-width: 760px; }
+.btn-brand, .btn-brand:hover, .btn-brand:disabled { background: var(--brand-accent); color: var(--ink); font-weight: 600; }
+a { color: var(--sky-mid); }
